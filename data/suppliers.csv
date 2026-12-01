@@ -1,0 +1,86 @@
+supplier_id,supplier_name,supplier_category,region,payment_terms_days,supplier_tier,is_active
+SUP001,Prime Components 01,Metals,Delhi NCR,30,Preferred,True
+SUP002,Precision Industries 02,Bearings,Maharashtra,60,Approved,True
+SUP003,Allied Industries 03,Packaging,Karnataka,45,Preferred,True
+SUP004,Prime Technologies 04,Plastics,Telangana,30,Approved,True
+SUP005,Dynamic Components 05,Plastics,Telangana,45,Preferred,True
+SUP006,Unity Manufacturing 06,Electronics,Tamil Nadu,30,Strategic,True
+SUP007,Apex Components 07,Metals,Telangana,60,Preferred,True
+SUP008,Prime Industries 08,Packaging,Telangana,45,Approved,True
+SUP009,Allied Supplies 09,Electrical,Karnataka,45,Approved,True
+SUP010,Unity Components 10,Metals,Other India,45,Approved,True
+SUP011,Dynamic Industries 11,Plastics,Karnataka,60,Approved,True
+SUP012,Dynamic Manufacturing 12,Electronics,Gujarat,45,Approved,True
+SUP013,Allied Manufacturing 13,Bearings,Delhi NCR,30,Approved,True
+SUP014,Unity Engineering 14,Bearings,Delhi NCR,30,Preferred,True
+SUP015,Apex Industries 15,Bearings,Maharashtra,90,Approved,True
+SUP016,Eastern Engineering 16,Bearings,Telangana,90,Approved,True
+SUP017,Precision Industries 17,Plastics,Gujarat,60,Preferred,True
+SUP018,Allied Engineering 18,Metals,Telangana,45,Strategic,True
+SUP019,Prime Components 19,Bearings,Maharashtra,90,Approved,True
+SUP020,Eastern Components 20,Plastics,Telangana,60,Preferred,True
+SUP021,National Engineering 21,Plastics,Telangana,60,Approved,True
+SUP022,Unity Engineering 22,Fasteners,Telangana,45,Preferred,True
+SUP023,Apex Technologies 23,Electrical,Delhi NCR,45,Strategic,True
+SUP024,Western Supplies 24,Electronics,Tamil Nadu,30,Approved,True
+SUP025,Prime Manufacturing 25,Bearings,Delhi NCR,90,Preferred,True
+SUP026,Prime Supplies 26,Packaging,Gujarat,45,Preferred,True
+SUP027,Precision Technologies 27,Fasteners,Telangana,30,Approved,True
+SUP028,Unity Engineering 28,Bearings,Tamil Nadu,45,Approved,True
+SUP029,Unity Industries 29,Plastics,Tamil Nadu,45,Preferred,True
+SUP030,Prime Components 30,Plastics,Tamil Nadu,30,Preferred,True
+SUP031,Allied Engineering 31,Plastics,Tamil Nadu,60,Approved,True
+SUP032,Prime Industries 32,Electrical,Maharashtra,60,Approved,True
+SUP033,Prime Manufacturing 33,Metals,Maharashtra,60,Approved,True
+SUP034,Precision Manufacturing 34,Plastics,Gujarat,45,Strategic,True
+SUP035,National Industries 35,Electronics,Maharashtra,60,Strategic,True
+SUP036,National Engineering 36,Metals,Tamil Nadu,45,Preferred,True
+SUP037,Allied Technologies 37,Electronics,Delhi NCR,60,Strategic,True
+SUP038,Precision Technologies 38,Bearings,Delhi NCR,30,Approved,True
+SUP039,Prime Supplies 39,Electrical,Tamil Nadu,45,Strategic,True
+SUP040,Vertex Supplies 40,Packaging,Telangana,30,Approved,True
+SUP041,Allied Industries 41,Electrical,Tamil Nadu,45,Approved,True
+SUP042,Western Manufacturing 42,Bearings,Maharashtra,45,Approved,False
+SUP043,Precision Technologies 43,Packaging,Telangana,30,Preferred,True
+SUP044,Dynamic Industries 44,Fasteners,Delhi NCR,30,Approved,True
+SUP045,National Components 45,Metals,Delhi NCR,45,Approved,True
+SUP046,Allied Components 46,Electronics,Tamil Nadu,30,Approved,True
+SUP047,National Manufacturing 47,Plastics,Tamil Nadu,90,Strategic,True
+SUP048,Precision Components 48,Electronics,Maharashtra,45,Strategic,True
+SUP049,Allied Supplies 49,Packaging,Tamil Nadu,45,Approved,True
+SUP050,National Industries 50,Bearings,Telangana,45,Preferred,True
+SUP051,Western Manufacturing 51,Bearings,Karnataka,30,Preferred,True
+SUP052,Western Industries 52,Electrical,Delhi NCR,90,Preferred,True
+SUP053,Precision Industries 53,Fasteners,Maharashtra,45,Approved,True
+SUP054,Allied Technologies 54,Plastics,Karnataka,60,Approved,True
+SUP055,Dynamic Supplies 55,Plastics,Tamil Nadu,30,Preferred,True
+SUP056,Precision Technologies 56,Metals,Other India,45,Approved,True
+SUP057,Unity Manufacturing 57,Plastics,Gujarat,45,Strategic,True
+SUP058,Unity Manufacturing 58,Electrical,Gujarat,90,Approved,True
+SUP059,National Industries 59,Bearings,Karnataka,45,Approved,True
+SUP060,Vertex Supplies 60,Packaging,Other India,45,Strategic,True
+SUP061,Western Components 61,Electronics,Telangana,45,Strategic,True
+SUP062,Apex Components 62,Bearings,Maharashtra,45,Preferred,True
+SUP063,Vertex Technologies 63,Fasteners,Gujarat,45,Approved,True
+SUP064,Vertex Technologies 64,Electronics,Telangana,45,Approved,True
+SUP065,Eastern Supplies 65,Fasteners,Maharashtra,30,Approved,False
+SUP066,Prime Manufacturing 66,Fasteners,Telangana,60,Approved,True
+SUP067,Eastern Supplies 67,Electronics,Gujarat,60,Preferred,True
+SUP068,Western Supplies 68,Fasteners,Other India,30,Approved,True
+SUP069,Precision Supplies 69,Metals,Karnataka,45,Strategic,True
+SUP070,Apex Technologies 70,Plastics,Tamil Nadu,30,Strategic,True
+SUP071,Prime Technologies 71,Bearings,Delhi NCR,60,Approved,True
+SUP072,Dynamic Engineering 72,Electrical,Maharashtra,45,Approved,True
+SUP073,National Components 73,Plastics,Tamil Nadu,60,Preferred,True
+SUP074,Precision Manufacturing 74,Metals,Tamil Nadu,60,Approved,True
+SUP075,Vertex Manufacturing 75,Packaging,Telangana,60,Approved,True
+SUP076,Apex Technologies 76,Plastics,Other India,30,Approved,True
+SUP077,Precision Supplies 77,Fasteners,Delhi NCR,90,Approved,True
+SUP078,Vertex Supplies 78,Electrical,Karnataka,30,Preferred,True
+SUP079,Prime Technologies 79,Plastics,Karnataka,30,Preferred,True
+SUP080,Precision Technologies 80,Packaging,Karnataka,45,Preferred,True
+SUP081,Dynamic Supplies 81,Electronics,Telangana,45,Approved,True
+SUP082,Allied Industries 82,Plastics,Karnataka,60,Approved,True
+SUP083,National Industries 83,Electrical,Gujarat,60,Preferred,True
+SUP084,Dynamic Supplies 84,Bearings,Karnataka,45,Preferred,True
+SUP085,Apex Supplies 85,Packaging,Maharashtra,90,Preferred,True

@@ -1,0 +1,19 @@
+{
+  "dataset_as_of": "2026-11-30",
+  "synthetic": true,
+  "row_counts": {
+    "suppliers.csv": 85,
+    "materials.csv": 280,
+    "purchase_orders.csv": 5200,
+    "po_items.csv": 9777,
+    "goods_receipts.csv": 10433,
+    "inventory_snapshot.csv": 280
+  },
+  "purchase_order_count": 5200,
+  "po_item_count": 9777,
+  "goods_receipt_count": 10433,
+  "date_range": {
+    "po_date_start": "2025-12-01",
+    "po_date_end": "2026-11-30"
+  }
+}

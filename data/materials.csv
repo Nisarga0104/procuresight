@@ -1,0 +1,281 @@
+material_id,material_name,material_category,unit_of_measure,standard_unit_cost,reorder_point_units,safety_stock_units,avg_daily_demand_units
+MAT0001,Carton Box 001,Packaging,EA,79.89,541,38,31.0
+MAT0002,Steel Rod 002,Steel & Metals,EA,57.37,249,186,14.31
+MAT0003,Mounting Bracket 003,Electronics,KG,87.05,498,41,20.65
+MAT0004,Control Cable 004,Electronics,EA,46.55,182,105,10.92
+MAT0005,Carton Box 005,Electrical,EA,69.16,164,162,7.3
+MAT0006,Ball Bearing 006,Packaging,EA,62.45,484,218,27.57
+MAT0007,Polymer Seal 007,Fasteners,EA,105.75,568,192,18.39
+MAT0008,Mounting Bracket 008,Bearings,EA,108.41,527,56,19.7
+MAT0009,Polymer Seal 009,Plastics & Rubber,KG,13.78,470,217,33.86
+MAT0010,Rubber Gasket 010,Packaging,KG,8.08,208,154,33.8
+MAT0011,Control Cable 011,Electronics,KG,127.93,554,64,30.24
+MAT0012,Control Cable 012,Packaging,KG,149.84,427,115,8.19
+MAT0013,Steel Rod 013,Electronics,KG,22.93,169,204,21.61
+MAT0014,Control Cable 014,Electronics,EA,11.24,147,104,30.98
+MAT0015,Copper Terminal 015,Steel & Metals,M,59.39,533,64,14.36
+MAT0016,Hex Bolt 016,Electrical,EA,120.45,223,196,5.34
+MAT0017,Hex Bolt 017,Packaging,EA,251.63,478,211,28.76
+MAT0018,Steel Rod 018,Bearings,KG,84.68,152,215,17.9
+MAT0019,Copper Terminal 019,Steel & Metals,EA,39.81,225,211,20.62
+MAT0020,Hex Bolt 020,Steel & Metals,EA,25.56,227,195,34.41
+MAT0021,Ball Bearing 021,Plastics & Rubber,KG,55.13,226,116,22.04
+MAT0022,Copper Terminal 022,Bearings,M,42.34,430,66,16.02
+MAT0023,Rubber Gasket 023,Electrical,BOX,23.04,555,147,14.21
+MAT0024,Sensor Module 024,Electrical,EA,311.51,553,71,15.78
+MAT0025,Polymer Seal 025,Steel & Metals,EA,248.99,465,119,5.91
+MAT0026,Copper Terminal 026,Plastics & Rubber,M,143.4,185,154,28.23
+MAT0027,Polymer Seal 027,Steel & Metals,EA,24.96,579,209,29.64
+MAT0028,Ball Bearing 028,Bearings,M,112.93,361,84,11.39
+MAT0029,Sensor Module 029,Plastics & Rubber,EA,94.04,363,77,12.03
+MAT0030,Carton Box 030,Plastics & Rubber,EA,79.53,444,169,30.85
+MAT0031,Steel Rod 031,Bearings,EA,157.94,479,31,2.79
+MAT0032,Copper Terminal 032,Plastics & Rubber,M,93.7,575,137,19.18
+MAT0033,Steel Rod 033,Packaging,EA,102.41,382,171,17.3
+MAT0034,Control Cable 034,Packaging,EA,93.82,397,134,24.77
+MAT0035,Polymer Seal 035,Electronics,EA,72.94,467,102,7.39
+MAT0036,Polymer Seal 036,Packaging,EA,11.99,212,187,24.05
+MAT0037,Control Cable 037,Plastics & Rubber,EA,58.62,240,100,14.43
+MAT0038,Carton Box 038,Plastics & Rubber,KG,34.03,405,165,22.42
+MAT0039,Mounting Bracket 039,Electrical,EA,18.4,113,118,3.32
+MAT0040,Rubber Gasket 040,Bearings,M,228.05,246,35,17.24
+MAT0041,Copper Terminal 041,Steel & Metals,M,237.38,453,130,19.23
+MAT0042,Polymer Seal 042,Electronics,EA,173.35,587,39,9.07
+MAT0043,Rubber Gasket 043,Packaging,EA,67.83,350,206,6.61
+MAT0044,Polymer Seal 044,Steel & Metals,KG,172.09,287,144,8.22
+MAT0045,Mounting Bracket 045,Packaging,EA,55.16,308,100,13.36
+MAT0046,Control Cable 046,Steel & Metals,EA,64.87,436,122,5.19
+MAT0047,Mounting Bracket 047,Packaging,BOX,21.55,363,147,33.26
+MAT0048,Polymer Seal 048,Steel & Metals,BOX,76.51,92,79,15.36
+MAT0049,Control Cable 049,Plastics & Rubber,M,57.47,360,84,28.7
+MAT0050,Mounting Bracket 050,Bearings,EA,18.04,288,109,34.16
+MAT0051,Carton Box 051,Packaging,KG,52.27,444,79,4.66
+MAT0052,Control Cable 052,Fasteners,KG,51.02,535,174,23.51
+MAT0053,Copper Terminal 053,Electronics,EA,251.62,580,49,30.76
+MAT0054,Polymer Seal 054,Packaging,KG,116.76,397,187,22.93
+MAT0055,Ball Bearing 055,Electrical,EA,55.13,268,96,16.16
+MAT0056,Steel Rod 056,Bearings,EA,67.46,310,136,16.23
+MAT0057,Polymer Seal 057,Packaging,EA,56.69,171,59,3.18
+MAT0058,Copper Terminal 058,Fasteners,EA,45.95,566,103,19.64
+MAT0059,Hex Bolt 059,Packaging,EA,21.76,520,173,34.79
+MAT0060,Rubber Gasket 060,Electronics,M,48.02,524,81,33.64
+MAT0061,Rubber Gasket 061,Packaging,BOX,28.96,250,55,3.33
+MAT0062,Steel Rod 062,Packaging,KG,18.86,247,129,25.29
+MAT0063,Polymer Seal 063,Bearings,M,84.31,525,60,11.96
+MAT0064,Steel Rod 064,Electrical,BOX,76.14,363,89,31.8
+MAT0065,Sensor Module 065,Packaging,EA,11.96,446,115,3.49
+MAT0066,Polymer Seal 066,Fasteners,EA,49.19,334,137,32.88
+MAT0067,Control Cable 067,Plastics & Rubber,EA,127.27,310,151,29.64
+MAT0068,Control Cable 068,Fasteners,EA,134.34,408,158,5.88
+MAT0069,Sensor Module 069,Fasteners,M,130.58,502,190,3.97
+MAT0070,Carton Box 070,Electrical,EA,56.43,253,42,29.55
+MAT0071,Sensor Module 071,Electronics,EA,26.62,500,98,7.14
+MAT0072,Sensor Module 072,Electrical,EA,21.73,206,30,19.65
+MAT0073,Steel Rod 073,Steel & Metals,EA,73.18,289,31,32.22
+MAT0074,Mounting Bracket 074,Electronics,BOX,75.37,554,70,20.73
+MAT0075,Control Cable 075,Plastics & Rubber,EA,163.08,576,143,15.11
+MAT0076,Mounting Bracket 076,Plastics & Rubber,EA,139.07,560,199,16.69
+MAT0077,Sensor Module 077,Packaging,EA,48.79,244,176,4.08
+MAT0078,Carton Box 078,Fasteners,EA,18.96,518,152,33.97
+MAT0079,Control Cable 079,Steel & Metals,KG,41.63,566,177,12.25
+MAT0080,Polymer Seal 080,Packaging,EA,65.67,588,62,8.25
+MAT0081,Polymer Seal 081,Electrical,EA,45.98,90,189,11.44
+MAT0082,Polymer Seal 082,Plastics & Rubber,EA,33.41,467,199,33.82
+MAT0083,Copper Terminal 083,Electronics,M,67.69,598,48,5.11
+MAT0084,Steel Rod 084,Electronics,KG,35.57,477,119,30.62
+MAT0085,Hex Bolt 085,Fasteners,KG,32.01,201,187,25.36
+MAT0086,Sensor Module 086,Packaging,KG,71.15,476,120,29.39
+MAT0087,Hex Bolt 087,Bearings,M,38.8,134,189,34.2
+MAT0088,Ball Bearing 088,Plastics & Rubber,EA,67.19,329,207,29.79
+MAT0089,Steel Rod 089,Steel & Metals,EA,68.87,405,120,33.13
+MAT0090,Polymer Seal 090,Fasteners,EA,20.73,317,41,6.19
+MAT0091,Control Cable 091,Bearings,EA,36.27,443,94,28.26
+MAT0092,Steel Rod 092,Electronics,M,185.32,204,70,20.01
+MAT0093,Copper Terminal 093,Steel & Metals,EA,20.33,395,120,19.94
+MAT0094,Control Cable 094,Packaging,M,9.03,415,141,31.66
+MAT0095,Mounting Bracket 095,Packaging,M,11.22,409,118,34.07
+MAT0096,Copper Terminal 096,Electronics,EA,55.97,230,67,25.26
+MAT0097,Mounting Bracket 097,Fasteners,BOX,56.05,238,87,17.94
+MAT0098,Control Cable 098,Steel & Metals,KG,49.4,214,159,17.06
+MAT0099,Polymer Seal 099,Electrical,M,153.25,320,35,14.75
+MAT0100,Hex Bolt 100,Packaging,EA,5.63,384,70,13.93
+MAT0101,Sensor Module 101,Electronics,EA,76.44,268,199,14.92
+MAT0102,Steel Rod 102,Bearings,EA,205.87,293,48,4.96
+MAT0103,Steel Rod 103,Steel & Metals,EA,20.93,228,108,4.56
+MAT0104,Polymer Seal 104,Steel & Metals,EA,39.53,193,69,27.74
+MAT0105,Sensor Module 105,Plastics & Rubber,BOX,28.79,421,49,16.72
+MAT0106,Mounting Bracket 106,Bearings,KG,25.53,504,110,32.71
+MAT0107,Hex Bolt 107,Steel & Metals,EA,41.38,231,129,22.2
+MAT0108,Sensor Module 108,Bearings,EA,183.71,527,63,3.16
+MAT0109,Mounting Bracket 109,Plastics & Rubber,EA,260.29,376,44,7.2
+MAT0110,Sensor Module 110,Steel & Metals,EA,41.04,167,55,8.79
+MAT0111,Ball Bearing 111,Steel & Metals,BOX,275.7,270,153,34.2
+MAT0112,Steel Rod 112,Plastics & Rubber,EA,56.27,83,193,9.22
+MAT0113,Ball Bearing 113,Packaging,EA,242.41,100,64,19.02
+MAT0114,Sensor Module 114,Packaging,KG,50.44,254,90,32.89
+MAT0115,Copper Terminal 115,Plastics & Rubber,EA,61.03,316,95,34.25
+MAT0116,Steel Rod 116,Fasteners,EA,74.49,494,98,9.8
+MAT0117,Hex Bolt 117,Electronics,KG,814.05,149,76,3.62
+MAT0118,Polymer Seal 118,Plastics & Rubber,KG,112.57,516,40,7.07
+MAT0119,Ball Bearing 119,Fasteners,BOX,29.93,201,129,4.09
+MAT0120,Polymer Seal 120,Plastics & Rubber,KG,124.42,151,97,8.44
+MAT0121,Mounting Bracket 121,Steel & Metals,EA,40.14,443,95,20.76
+MAT0122,Rubber Gasket 122,Fasteners,M,36.01,482,80,32.11
+MAT0123,Copper Terminal 123,Plastics & Rubber,BOX,118.19,394,206,19.73
+MAT0124,Mounting Bracket 124,Electronics,KG,56.06,140,145,22.66
+MAT0125,Carton Box 125,Packaging,BOX,69.19,139,109,8.66
+MAT0126,Mounting Bracket 126,Packaging,M,55.25,282,69,28.42
+MAT0127,Mounting Bracket 127,Plastics & Rubber,M,72.68,314,182,22.39
+MAT0128,Rubber Gasket 128,Steel & Metals,EA,78.35,599,198,30.52
+MAT0129,Steel Rod 129,Fasteners,KG,10.52,228,36,33.31
+MAT0130,Copper Terminal 130,Electronics,EA,96.22,180,206,13.48
+MAT0131,Copper Terminal 131,Steel & Metals,KG,23.7,571,162,4.99
+MAT0132,Hex Bolt 132,Electronics,KG,16.02,160,48,9.46
+MAT0133,Mounting Bracket 133,Bearings,BOX,51.95,93,173,16.45
+MAT0134,Copper Terminal 134,Electrical,BOX,58.64,299,50,33.21
+MAT0135,Control Cable 135,Packaging,EA,30.28,288,39,14.48
+MAT0136,Hex Bolt 136,Packaging,KG,110.65,402,51,27.44
+MAT0137,Control Cable 137,Steel & Metals,KG,17.45,536,117,19.84
+MAT0138,Rubber Gasket 138,Steel & Metals,EA,38.63,565,147,8.03
+MAT0139,Control Cable 139,Bearings,EA,33.21,230,107,12.58
+MAT0140,Polymer Seal 140,Electronics,EA,52.48,590,53,23.56
+MAT0141,Sensor Module 141,Steel & Metals,M,69.2,408,67,24.2
+MAT0142,Control Cable 142,Bearings,EA,23.18,116,191,16.35
+MAT0143,Rubber Gasket 143,Steel & Metals,BOX,101.05,567,212,9.55
+MAT0144,Polymer Seal 144,Bearings,EA,57.6,151,173,25.82
+MAT0145,Rubber Gasket 145,Bearings,BOX,10.93,386,49,7.57
+MAT0146,Rubber Gasket 146,Steel & Metals,EA,10.33,491,185,32.91
+MAT0147,Mounting Bracket 147,Bearings,M,54.03,209,161,8.2
+MAT0148,Rubber Gasket 148,Electronics,EA,45.25,220,129,5.54
+MAT0149,Control Cable 149,Electronics,KG,50.0,327,57,18.42
+MAT0150,Sensor Module 150,Steel & Metals,M,53.31,540,219,19.15
+MAT0151,Rubber Gasket 151,Electrical,BOX,66.14,196,114,18.77
+MAT0152,Rubber Gasket 152,Electrical,M,122.18,424,38,16.41
+MAT0153,Copper Terminal 153,Plastics & Rubber,EA,21.23,315,69,34.83
+MAT0154,Carton Box 154,Electrical,EA,20.16,138,106,18.05
+MAT0155,Ball Bearing 155,Packaging,EA,21.56,449,41,17.77
+MAT0156,Polymer Seal 156,Packaging,EA,69.8,512,91,15.92
+MAT0157,Carton Box 157,Packaging,KG,157.31,379,118,4.21
+MAT0158,Polymer Seal 158,Electrical,KG,37.84,171,210,21.57
+MAT0159,Ball Bearing 159,Steel & Metals,M,6.51,160,46,9.52
+MAT0160,Sensor Module 160,Electronics,M,12.83,300,139,23.04
+MAT0161,Hex Bolt 161,Fasteners,KG,26.89,343,203,3.68
+MAT0162,Ball Bearing 162,Bearings,M,33.99,367,183,34.39
+MAT0163,Steel Rod 163,Electronics,EA,38.59,206,205,17.48
+MAT0164,Carton Box 164,Steel & Metals,EA,56.42,340,62,31.59
+MAT0165,Control Cable 165,Steel & Metals,KG,41.89,233,182,17.69
+MAT0166,Mounting Bracket 166,Steel & Metals,M,133.21,436,215,3.99
+MAT0167,Steel Rod 167,Electrical,EA,30.73,494,91,29.13
+MAT0168,Rubber Gasket 168,Steel & Metals,EA,26.23,419,124,23.39
+MAT0169,Rubber Gasket 169,Packaging,KG,82.03,80,130,27.8
+MAT0170,Control Cable 170,Bearings,EA,14.8,595,123,16.13
+MAT0171,Control Cable 171,Electronics,EA,76.04,92,85,23.05
+MAT0172,Copper Terminal 172,Packaging,M,59.57,599,214,30.26
+MAT0173,Polymer Seal 173,Electronics,KG,48.17,96,211,22.83
+MAT0174,Copper Terminal 174,Electrical,EA,210.62,348,102,13.47
+MAT0175,Ball Bearing 175,Fasteners,M,32.17,135,183,23.86
+MAT0176,Hex Bolt 176,Packaging,EA,314.58,129,105,24.17
+MAT0177,Carton Box 177,Electrical,M,45.08,435,181,33.7
+MAT0178,Control Cable 178,Steel & Metals,EA,18.44,458,141,14.24
+MAT0179,Polymer Seal 179,Bearings,KG,57.94,141,119,16.03
+MAT0180,Carton Box 180,Packaging,EA,21.87,587,54,28.8
+MAT0181,Ball Bearing 181,Electronics,EA,28.82,246,154,18.69
+MAT0182,Hex Bolt 182,Electronics,M,76.51,245,91,26.31
+MAT0183,Steel Rod 183,Steel & Metals,EA,87.55,234,71,17.17
+MAT0184,Copper Terminal 184,Packaging,EA,32.17,319,66,9.11
+MAT0185,Ball Bearing 185,Packaging,EA,126.38,172,216,26.59
+MAT0186,Rubber Gasket 186,Bearings,KG,146.04,300,49,6.33
+MAT0187,Copper Terminal 187,Packaging,M,185.09,189,181,8.55
+MAT0188,Mounting Bracket 188,Packaging,BOX,85.63,106,194,22.69
+MAT0189,Copper Terminal 189,Plastics & Rubber,EA,173.98,271,35,26.66
+MAT0190,Ball Bearing 190,Steel & Metals,EA,11.04,429,141,31.52
+MAT0191,Control Cable 191,Plastics & Rubber,EA,41.67,476,139,11.0
+MAT0192,Hex Bolt 192,Electrical,KG,26.13,263,98,5.65
+MAT0193,Ball Bearing 193,Steel & Metals,BOX,60.42,248,156,33.55
+MAT0194,Control Cable 194,Steel & Metals,KG,33.59,489,107,7.1
+MAT0195,Control Cable 195,Bearings,KG,47.41,434,113,8.52
+MAT0196,Copper Terminal 196,Plastics & Rubber,EA,270.39,512,111,11.61
+MAT0197,Hex Bolt 197,Plastics & Rubber,BOX,47.26,551,182,19.47
+MAT0198,Ball Bearing 198,Packaging,EA,77.61,507,150,31.13
+MAT0199,Ball Bearing 199,Plastics & Rubber,EA,44.82,566,102,27.1
+MAT0200,Rubber Gasket 200,Bearings,EA,58.23,296,206,25.37
+MAT0201,Polymer Seal 201,Steel & Metals,EA,54.88,285,182,7.78
+MAT0202,Carton Box 202,Packaging,EA,79.92,247,207,13.8
+MAT0203,Polymer Seal 203,Plastics & Rubber,EA,147.01,202,168,17.79
+MAT0204,Ball Bearing 204,Electrical,EA,221.47,469,104,6.87
+MAT0205,Copper Terminal 205,Packaging,KG,71.04,451,176,11.02
+MAT0206,Steel Rod 206,Packaging,EA,90.12,496,92,12.17
+MAT0207,Ball Bearing 207,Steel & Metals,EA,20.53,167,81,6.2
+MAT0208,Mounting Bracket 208,Electrical,BOX,50.67,335,115,20.16
+MAT0209,Control Cable 209,Steel & Metals,M,121.42,195,214,25.27
+MAT0210,Sensor Module 210,Electrical,EA,113.99,544,137,4.31
+MAT0211,Ball Bearing 211,Steel & Metals,EA,65.36,219,102,17.88
+MAT0212,Mounting Bracket 212,Bearings,M,115.98,154,117,27.81
+MAT0213,Mounting Bracket 213,Plastics & Rubber,EA,82.86,376,85,26.68
+MAT0214,Carton Box 214,Electronics,EA,151.45,537,155,28.9
+MAT0215,Hex Bolt 215,Packaging,BOX,69.82,556,96,16.79
+MAT0216,Ball Bearing 216,Bearings,EA,40.35,129,135,29.08
+MAT0217,Hex Bolt 217,Plastics & Rubber,KG,72.64,249,100,9.94
+MAT0218,Steel Rod 218,Steel & Metals,KG,4.52,159,90,13.91
+MAT0219,Copper Terminal 219,Steel & Metals,KG,75.6,240,214,7.82
+MAT0220,Sensor Module 220,Bearings,EA,2.46,357,95,17.43
+MAT0221,Copper Terminal 221,Steel & Metals,EA,12.62,225,43,14.94
+MAT0222,Mounting Bracket 222,Steel & Metals,EA,80.16,115,101,9.95
+MAT0223,Control Cable 223,Electrical,EA,81.93,345,131,26.81
+MAT0224,Control Cable 224,Electronics,M,20.33,107,47,12.36
+MAT0225,Hex Bolt 225,Plastics & Rubber,EA,29.81,197,88,11.0
+MAT0226,Copper Terminal 226,Bearings,KG,175.03,80,61,6.32
+MAT0227,Mounting Bracket 227,Fasteners,M,36.18,125,125,16.48
+MAT0228,Carton Box 228,Electrical,M,367.41,306,167,12.0
+MAT0229,Rubber Gasket 229,Fasteners,EA,54.51,522,214,14.19
+MAT0230,Copper Terminal 230,Steel & Metals,EA,77.23,482,103,9.79
+MAT0231,Hex Bolt 231,Packaging,BOX,215.8,131,194,27.18
+MAT0232,Sensor Module 232,Electrical,KG,61.03,98,70,32.69
+MAT0233,Hex Bolt 233,Fasteners,M,23.29,255,178,18.43
+MAT0234,Mounting Bracket 234,Electronics,BOX,49.74,419,136,23.22
+MAT0235,Ball Bearing 235,Bearings,M,52.97,468,174,30.62
+MAT0236,Carton Box 236,Plastics & Rubber,EA,17.12,508,173,34.96
+MAT0237,Mounting Bracket 237,Plastics & Rubber,KG,43.93,257,131,22.25
+MAT0238,Carton Box 238,Packaging,EA,29.05,167,78,31.36
+MAT0239,Polymer Seal 239,Electrical,KG,119.79,93,129,31.98
+MAT0240,Polymer Seal 240,Bearings,BOX,56.23,156,187,28.12
+MAT0241,Control Cable 241,Electronics,EA,42.93,113,214,17.21
+MAT0242,Carton Box 242,Bearings,EA,49.89,527,206,4.68
+MAT0243,Copper Terminal 243,Plastics & Rubber,EA,66.0,219,64,2.52
+MAT0244,Sensor Module 244,Electrical,BOX,92.23,508,143,17.75
+MAT0245,Rubber Gasket 245,Electrical,EA,23.34,367,49,18.31
+MAT0246,Hex Bolt 246,Electronics,EA,22.53,360,157,15.44
+MAT0247,Polymer Seal 247,Plastics & Rubber,EA,139.63,316,218,20.75
+MAT0248,Hex Bolt 248,Fasteners,EA,38.46,505,39,20.22
+MAT0249,Hex Bolt 249,Fasteners,EA,16.37,102,154,29.61
+MAT0250,Sensor Module 250,Bearings,EA,79.62,128,209,5.59
+MAT0251,Mounting Bracket 251,Plastics & Rubber,EA,80.95,300,190,9.43
+MAT0252,Hex Bolt 252,Bearings,EA,14.86,285,104,28.17
+MAT0253,Carton Box 253,Electrical,EA,66.36,363,49,29.98
+MAT0254,Sensor Module 254,Bearings,EA,102.03,463,205,34.83
+MAT0255,Polymer Seal 255,Plastics & Rubber,EA,75.06,385,205,30.81
+MAT0256,Ball Bearing 256,Electronics,KG,93.43,213,140,31.37
+MAT0257,Hex Bolt 257,Electrical,EA,16.55,250,215,12.37
+MAT0258,Control Cable 258,Electrical,EA,72.34,471,30,15.25
+MAT0259,Sensor Module 259,Plastics & Rubber,EA,42.21,184,147,10.85
+MAT0260,Mounting Bracket 260,Plastics & Rubber,EA,36.22,342,37,22.01
+MAT0261,Steel Rod 261,Bearings,EA,114.43,360,207,32.98
+MAT0262,Polymer Seal 262,Fasteners,EA,191.98,470,159,13.37
+MAT0263,Polymer Seal 263,Electronics,M,250.94,451,203,20.38
+MAT0264,Steel Rod 264,Plastics & Rubber,EA,166.93,321,136,11.78
+MAT0265,Carton Box 265,Steel & Metals,EA,49.74,240,45,7.6
+MAT0266,Ball Bearing 266,Steel & Metals,EA,73.69,271,35,8.44
+MAT0267,Polymer Seal 267,Electronics,EA,104.77,294,93,3.91
+MAT0268,Polymer Seal 268,Steel & Metals,EA,60.52,193,171,33.33
+MAT0269,Mounting Bracket 269,Electronics,M,61.02,405,58,15.3
+MAT0270,Polymer Seal 270,Electrical,M,109.97,188,191,29.53
+MAT0271,Sensor Module 271,Steel & Metals,EA,51.92,417,75,24.48
+MAT0272,Carton Box 272,Fasteners,EA,29.37,470,124,8.33
+MAT0273,Ball Bearing 273,Bearings,EA,38.39,580,68,7.79
+MAT0274,Control Cable 274,Fasteners,EA,93.58,141,118,28.8
+MAT0275,Ball Bearing 275,Packaging,KG,54.74,475,115,10.74
+MAT0276,Carton Box 276,Bearings,EA,72.91,124,31,32.14
+MAT0277,Copper Terminal 277,Fasteners,EA,96.5,255,137,6.62
+MAT0278,Sensor Module 278,Bearings,BOX,39.7,171,179,24.36
+MAT0279,Copper Terminal 279,Electronics,EA,103.84,164,207,28.88
+MAT0280,Carton Box 280,Fasteners,EA,75.34,171,92,9.76
