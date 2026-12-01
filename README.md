@@ -20,25 +20,25 @@ The project combines relational data modelling, SQL analysis, Python data proces
 
 ### 1. Executive Overview
 
-![Executive Overview](assets/screenshots/Executive Overview.png)
+![Executive Overview](assets/screenshots/executive-overview.png)
 
 Tracks procurement spend, purchase-order volume, delivery outcomes, category-wise spending and top materials.
 
 ### 2. Supplier Performance
 
-![Supplier Performance](assets/screenshots/Supplier Performance.png)
+![Supplier Performance](assets/screenshots/supplier-performance.png)
 
 Compares supplier delivery reliability, completed PO performance, procurement volume and supplier-level exceptions.
 
 ### 3. PO Control Tower
 
-![PO Control Tower](assets/screenshots/PO Control Tower.png)
+![PO Control Tower](assets/screenshots/po-control-tower.png)
 
 Provides a filterable purchase-order exception register to investigate overdue, late and in-progress orders, with CSV export.
 
 ### 4. Inventory Actions
 
-![Inventory Actions](assets/screenshots/Inventory Actions.png)
+![Inventory Actions](assets/screenshots/inventory-actions.png)
 
 Highlights critical stock risks, replenishment candidates and excess-stock review opportunities using inventory and outstanding purchase-order quantities.
 
